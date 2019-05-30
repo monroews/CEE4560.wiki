@@ -1,6 +1,9 @@
 [[Home]]
+
 [[Syllabus]]
+
 [[Grading]]
+
 [[Assignments]]
 * [[Goals assignment]]
 
