@@ -3,8 +3,6 @@
 [[Syllabus]]
 
 [[Grading]]
-
-[[Assignments]]
 * [[Goals assignment]]
 
 [[Resources]]
