@@ -22,7 +22,7 @@ Resources to gain more background on Honduras and
 * [Brief History of Honduras Water Policy]
 * [aftermath of Honduran Coup](http://cepr.net/publications/op-eds-columns/hard-choices-hillary-clinton-admits-role-in-honduran-coup-aftermath)
 * [Reflection in Action Collier and Williams](https://github.com/monroews/CEE4560/raw/master/resources/Reflection%20in%20Action%20Collier%20and%20Williams.pdf)
-* [AguaClara philosophy of empowerment]
+* [[Philosophy of empowerment]]
 
 Resources about Honduras
 [Safety and Sanctuary: Pentecostalism and Youth Gang Violence in Honduras by Jon Wolseth Latin American Perspectives 2008; 35; 96]
