@@ -8,6 +8,7 @@
 * [[Health and Safety in Honduras]]
 * [[Visa requirements]]
 * [CDC traveler advice](https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras)
+* [[Student advice]]
 
 [[Grading]]
 * [[Goals assignment]]
