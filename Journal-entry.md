@@ -1,9 +1,9 @@
 Send an email to Monroe containing one journal entry from the trip. Put the journal entry in the body of the email. DO NOT send an attachment.
 
-#Journal Format
+# Journal Format
 You may write your journal in a free flowing essay form or respond to the following entries that may apply for a particular day in Honduras.
 
-##Journal format A
+## Journal format A
 * How did making connections between what you know and what you learned help you actively process information?
 * How did making connections between what you know and what you learned help you organize what you learned in meaningful ways?
 * What connections can you make between what you learned and other topics and/or disciplines?  How did making these connections give you greater insight?
