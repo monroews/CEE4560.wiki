@@ -2,6 +2,7 @@
 Pack light! Everything you need should fit easily in ONE carry on bag. The airplane luggage guidelines are not our constraint! We will be traveling in two 15 passenger vans and will be using the back seat for our luggage.
 * Honduras has the same electrical outlets that are standard in the US.
 * Pack your prescription meds in your carry on bag in plastic bags. We will take a direct flight but problems can always come up.
+* See [[Medical kit]] for more ideas
 
 One methodology is "When in doubt, go without." We will be a big group so chances are, if you forgot something, someone else can help you out.
 
