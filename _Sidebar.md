@@ -15,3 +15,4 @@
 * [[Service Learning]]
 * [[Packing tips]]
 * [[Health and Safety in Honduras]]
+* [[Visa requirements]]
