@@ -2,6 +2,8 @@
 
 [[Syllabus]]
 
+[[Trip]]
+
 [[Grading]]
 * [[Goals assignment]]
 * [[Journal entry]]
