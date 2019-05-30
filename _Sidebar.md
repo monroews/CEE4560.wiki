@@ -4,6 +4,9 @@
 
 [[Grading]]
 * [[Goals assignment]]
+* [[Journal entry]]
+* [[Individual reflection assignment]]
+
 
 [[Resources]]
 * [[Learning Outcomes]]
