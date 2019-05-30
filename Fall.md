@@ -6,12 +6,13 @@ Meeting location TBD
 |---|---|---|
 |Oct. 25|Introductions (10 minutes), US-Central America history and current events in Honduras (25 minutes), Why are we going to Honduras (25 minutes)|Read before our meeting! [Flora-Social Aspects of Small Water Systems](https://github.com/monroews/CEE4560/raw/master/resources/Flora-Social%20Aspects%20of%20Small%20Water%20Systems.pdf) and [To Hell with Good Intentions by Illich](http://www.swaraj.org/illich_hell.htm)|
 |Nov. 15|Monroe's pretrip reflections and reflecting on our goals and intentions for the trip|Read before our meeting! [Korten - From Relief to People's Movement](https://github.com/monroews/CEE4560/raw/master/resources/Korten%20-%20From%20Relief%20to%20People's%20Movement.pdf) and [health and safety pre-departure modules](https://cornell.sabacloud.com/Saba/Web_spf/NA1PRD0089/common/ledetail/cours000000000007960/latestversion)
+|Jan. 3| Time to pack!|[[Goals assignment]]
+
+
 
 Service Learning is a Grand Failure... and it’s a Good Thing, too. By Michael DeWilde http://communityworkingclassics.org/service_learning.html
 Table 1. Transformational Service-Learning Process Model from Richard Kiely.
 
-Goals assignment (due by the start of the trip)
-Write a 1 page email (and send it to Monroe) describing your perception of the program goals for the trip to Honduras and how you connect those goals to your Cornell education and your goals for your life after graduating from Cornell. What might you do prior to the trip and during the trip to improve your ability to meet those goals?
 
 Resources to gain more background on Honduras and 
 * [To Hell with Good Intentions](http://www.swaraj.org/illich_hell.htm)
