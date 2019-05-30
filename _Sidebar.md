@@ -4,6 +4,8 @@
 
 [[Trip]]
 
+[[Flight]]
+
 [[Grading]]
 * [[Goals assignment]]
 * [[Journal entry]]
