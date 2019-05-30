@@ -13,6 +13,7 @@
 
 # Resources about Honduras
 
+* [[Health and Safety in Honduras]]
 * [Safety and Sanctuary: Pentecostalism and Youth Gang Violence in Honduras by Jon Wolseth Latin American Perspectives 2008; 35; 96](http://lap.sagepub.com/cgi/reprint/35/4/96)
 * [Honduras News](http://hondurasnews.com/)
 * [Council on Hemispheric Affairs](http://www.coha.org/category/region/central-america/honduras/)
