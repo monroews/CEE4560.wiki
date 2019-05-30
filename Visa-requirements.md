@@ -1,0 +1,5 @@
+# Visa Requirements for travel to Honduras
+
+If you are a US citizen, then you don't need a visa to go to Honduras. Citizens from other countries need to check visa requirements at [VisaHQ](http://honduras.visahq.com/). If you need a visa you can obtain the necessary visa by going in person to the Honduran consulate in New York City. It is your responsibility to make sure you have the necessary visa to enter Honduras.
+
+Students who had to get a visa at the Honduran consulate in the past report that the consulate did not ask to see the flight ticket. The consulate did need to see the I-20, a study visa required of all international students. (As per the visitor visa instructions that a "Copy of both sides of the card of residence or copy of the visa stamped in the passport (I-94, I-20 or DS-2019)" is required).
