@@ -1,10 +1,7 @@
-
-Service Learning is a Grand Failure... and it’s a Good Thing, too. By Michael DeWilde http://communityworkingclassics.org/service_learning.html
-Table 1. 
-
-
 # Resources to gain more background on Honduras and international engagement.
-* Transformational Service-Learning Process Model from Richard Kiely.
+
+* [Service Learning is a Grand Failure... and it’s a Good Thing, too. By Michael DeWilde](http://communityworkingclassics.org/service_learning.html)
+* Transformational [[Service Learning]] Process Model from Richard Kiely.
 * [To Hell with Good Intentions](http://www.swaraj.org/illich_hell.htm)
 * [Community Water System Governance in Honduras by Maren Hill](https://github.com/monroews/CEE4560/blob/master/resources/Thesis%20Draft%20by%20Maren%20Hill.pdf)
 * [Experiential learning according to wikipedia](http://en.wikipedia.org/wiki/Experiential_learning)
