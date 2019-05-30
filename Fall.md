@@ -13,15 +13,15 @@ Table 1. Transformational Service-Learning Process Model from Richard Kiely.
 Goals assignment (due by the start of the trip)
 Write a 1 page email (and send it to Monroe) describing your perception of the program goals for the trip to Honduras and how you connect those goals to your Cornell education and your goals for your life after graduating from Cornell. What might you do prior to the trip and during the trip to improve your ability to meet those goals?
 
-
+Resources to gain more background on Honduras and 
 * [To Hell with Good Intentions](http://www.swaraj.org/illich_hell.htm)
 * [Community Water System Governance in Honduras by Maren Hill](https://github.com/monroews/CEE4560/blob/master/resources/Thesis%20Draft%20by%20Maren%20Hill.pdf)
 * [Experiential learning according to wikipedia](http://en.wikipedia.org/wiki/Experiential_learning)
 * [[Principles of engagement]]
 * [[Service Learning]]
 * [Brief History of Honduras Water Policy]
-* [aftermath of Honduran Coup]
-* [Reflection in Action Collier and Williams]
+* [aftermath of Honduran Coup](http://cepr.net/publications/op-eds-columns/hard-choices-hillary-clinton-admits-role-in-honduran-coup-aftermath)
+* [Reflection in Action Collier and Williams](https://github.com/monroews/CEE4560/raw/master/resources/Reflection%20in%20Action%20Collier%20and%20Williams.pdf)
 * [AguaClara philosophy of empowerment]
 
 Resources about Honduras
