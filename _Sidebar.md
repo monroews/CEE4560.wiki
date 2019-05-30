@@ -14,3 +14,4 @@
 * [[Principles of Engagement]]
 * [[Service Learning]]
 * [[Packing tips]]
+* [[Health and Safety in Honduras]]
