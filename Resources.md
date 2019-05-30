@@ -1,4 +1,4 @@
-# Resources to gain more background on Honduras and international engagement.
+# Resources on international engagement
 
 * [Service Learning is a Grand Failure... and it’s a Good Thing, too. By Michael DeWilde](http://communityworkingclassics.org/service_learning.html)
 * Transformational [[Service Learning]] Process Model from Richard Kiely.
