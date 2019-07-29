@@ -1,4 +1,4 @@
-Welcome to the CEE4560: Engineering in Context. This course is centered on an [educational trip to Honduras](https://github.com/monroews/CEE4560/raw/master/resources/Honduras_brochure.pdf).
+Welcome to the CEE4560: Engineering in Context. This course is centered on an educational trip to Honduras. [Check out this brochure with more details about the experience](https://github.com/monroews/CEE4560/raw/master/resources/Honduras_brochure.pdf).
 
 Sign up for the January trip at [Global Learning](https://experience.cornell.edu/opportunities/cornell-intl-course-aguaclara-honduras-cee-45604561)!
 
