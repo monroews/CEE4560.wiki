@@ -1,7 +1,13 @@
 Welcome to the CEE 4560 - 4562: Engineering in Context. This course is centered on an educational trip to Honduras. [Check out this brochure with more details about the experience](https://github.com/monroews/CEE4560/raw/master/resources/Honduras_brochure.pdf).
 ![](https://lh3.googleusercontent.com/X0_yYRh60l6V6sG2ybUOnyx640Ni-Xmw7fFEWLl-7COtKTUR576YrROTlMw7YzCoN5LbbinW_vQxZzqJQ0FOZZQjNfKRWMH1D75BFIDGoQtIXzYD8Q6hAFBmIxt5abbM0aVJAI0D0mO_0CDog-93_hlAutyFxylwC-QIORDgjkm9mEojFAwDE-USNbY1bMJCFVtqrNEEXoFm8YPooDCp2U372qUpcbrxe2sfbl_MsWOshZxZUqoMxgMH4r-RIjzxF57pDOFCbpxDVDZ7G6SgFM_WPjDOaOCXkfBP-lwu2cEwW8QgNtBr5kJKuzFFSqFfSuoKRyPtHMng1oTPiHJYgmqw8tvMFGms-Zp7fk8pl7elq49upJ6bxquTJe2kPgix3UK15gxVtGLh2MP6yzgPYma7aFu4lKIPwB4FjC5zigC84h8v5vzVnZ3WbT3P3YjL_ozJ7EypcFKEPvDvuLnWSlSlFFp-A576p2GLeT8ZGEzHdp7ORchgvHTl3Ys0thPdAIQrPdu19EdL9BJ1FkqGcvtdztJMEHqRnEx-AJg0rBC57SzRsG8r3_jlyNnJ84HBtFtsoHXDVBhZYIdXm9UUVJ6MrC-tP0W8OZLA6UFFnV3Ab69FOGh71AQNWGSOZWV1pGLk8_3YDRaFKEEKlkXQXDXqPfSKo8hjfFSjxSjgH-BlElfUyK5YKbbTOblHuu0bKwzbfsB2tTZfGJC7_DYnuFA8=w1920-h614-no)
 
-Sign up for the January trip at [Global Learning](https://experience.cornell.edu/opportunities/cornell-intl-course-aguaclara-honduras-cee-45604561)!
+Sign up for the January trip at [Global Learning](https://experience.cornell.edu/opportunities/cornell-intl-course-aguaclara-honduras-cee-45604561) by October 1!
+
+
+
+Register for CEE 4560
+
+Sign up for financial assistance at
 
 Environmental Engineering in an International Context I and II
 CEE 4560, 4561, 4562 Environmental Engineering in an International Context
