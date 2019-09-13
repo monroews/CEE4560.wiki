@@ -13,7 +13,7 @@
 [[Grading]]
 * [[Goals assignment]]
 * [[Journal entry]]
-* [[Individual reflection assignment]]
+* [Final Report](https://www.tfaforms.com/4761898)
 
 [[Resources]]
 * [[Learning Outcomes]]
