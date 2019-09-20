@@ -3,7 +3,7 @@ Welcome to the CEE 4560 - 4562: Engineering in Context. This course is centered 
 
 * Register for CEE 4560 (you can assume you are going and if it turns out that you need to drop the course for whatever reason that is easily done even late in the semester)
 * Sign up for the January trip at [Global Learning](https://experience.cornell.edu/opportunities/cornell-intl-course-aguaclara-honduras-cee-45604561) by October 10!
-* Sign up for Travel grant application before October 10 (assume you will be going!) I will provide a link here soon!
+* Apply for financial assistance through Cornell's [Off-Campus Opportunity Fund](https://experience.cornell.edu/opportunities/campus-opportunity-fund-ocof). See the [tips for a strong application](https://engaged.cornell.edu/grant/community-engaged-student-travel-grants/)!
 * Funding decision by late October, early November
 * Deadline for final decision from each student is early November
 * Global Learning will finalize purchase of tickets and place charge on bursar account by mid November
