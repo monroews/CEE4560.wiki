@@ -3,6 +3,7 @@ Welcome to the 4560 - 4562: Engineering in Context. This course is centered on a
 
 * Sign up for the January trip at [Global Learning](https://experience.cornell.edu/opportunities/cornell-intl-course-aguaclara-honduras-cee-45604561) by October 10!
 * Apply for financial assistance through Cornell's [Off-Campus Opportunity Fund](https://experience.cornell.edu/opportunities/campus-opportunity-fund-ocof). See the [tips for a strong application](https://engaged.cornell.edu/grant/community-engaged-student-travel-grants/)!
+* Apply for funding from [Latin American Studies Program](https://fundingapp.einaudi.cornell.edu/)
 * Register for [CEE 4560](https://classes.cornell.edu/browse/roster/FA19/class/CEE/4560) (you can assume you are going and if it turns out that you need to drop the course for whatever reason that is easily done even late in the semester). Regular add for this 2nd half of the semester course begins October 23rd and ends October 30th.
 * Register for [SPAN 1501: Strategies for Spanish Abroad](https://classes.cornell.edu/browse/roster/FA19/class/SPAN/1501) for the second half of the fall semester. This course will help you converse with the amazing people we will be meeting in Honduras. 
 * Funding decision by late October, early November
