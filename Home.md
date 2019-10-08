@@ -10,7 +10,7 @@ Welcome to the 4560 - 4562: Engineering in Context. This course is centered on a
      * Funding and Financial Aid (Estimated cost for the trip is $2500. Here you state how much support you need.)
      * Personal Statement
      * Resume
-     * Off-Campus Program and Partner Information (I don't know what the form requires. I suggest entering the name of our partner: Agua Para el Pueblo)
+     * Off-Campus Program and Partner Information (Enter the following: Agua Para el Pueblo, (+504) 2232-6558, Barrio San Rafael, Ave. Terencio Sierra, frente a Restaurante Pekin. Tegucigalpa MDC, Honduras Apartado Postal 1360)
      * Budget Estimate (write "$2500 estimated - contact Global Learning for the budget")
 
    * Students are exempt from the following applications sections:
