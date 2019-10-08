@@ -7,22 +7,16 @@ Welcome to the 4560 - 4562: Engineering in Context. This course is centered on a
    * Students must complete the following application sections:
      
      * Academic Background
-     * Funding and Financial Aid
+     * Funding and Financial Aid (Estimated cost for the trip is $2500. Here you state how much support you need.)
      * Personal Statement
      * Resume
-     * Off-Campus Program and Partner Information
+     * Off-Campus Program and Partner Information (I don't know what the form requires. I suggest entering the name of our partner: Agua Para el Pueblo)
      * Budget Estimate (write "$2500 estimated - contact Global Learning for the budget")
 
    * Students are exempt from the following applications sections:
 
      * Engaged Cornell: Community-Engaged Student Travel grant program (for the proposal, you can write “Please refer to letter of support”.
-     * Letter of Support: I have provided one in the Box folder they should use.
- 
-
-Hopefully this is helpful!
-
- 
-
+     * Use this [Letter of Support](https://github.com/monroews/CEE4560/raw/master/resources/CESTG_LOR3.pdf)
 
 * Apply for funding from [Latin American Studies Program](https://fundingapp.einaudi.cornell.edu/). When you click the link, then log-in with your Cornell NetID and select the UG Course Extension Travel Stipend
 * Register for [CEE 4560](https://classes.cornell.edu/browse/roster/FA19/class/CEE/4560) (you can assume you are going and if it turns out that you need to drop the course for whatever reason that is easily done even late in the semester). Regular add for this 2nd half of the semester course begins October 23rd and ends October 30th.
