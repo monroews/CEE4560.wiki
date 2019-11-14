@@ -1,6 +1,4 @@
-Two meetings: First meeting to discuss assigned readings and discuss goals for the trip to Honduras. Second meeting is the pre-departure meeting that will cover health and safety issues, traveling in a team, logistics, guidelines for clothing, etc.
-Meeting time TBD
-Meeting location TBD
+Two meetings: First meeting is the pre-departure meeting that will cover health and safety issues, traveling in a team, logistics, guidelines for clothing, etc.  Second meeting we will discuss to discuss goals for the trip to Honduras. 
 
 |Date|Topic|Assignment|
 |---|---|---|
