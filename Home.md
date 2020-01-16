@@ -19,6 +19,7 @@ Welcome to the 4560 - 4562: Engineering in Context. This course is centered on a
      * Use this [Letter of Support](https://github.com/monroews/CEE4560/raw/master/resources/CESTG_LOR3.pdf)
 
 * Apply for funding from [Latin American Studies Program](https://fundingapp.einaudi.cornell.edu/). When you click the link, then log-in with your Cornell NetID and select the UG Course Extension Travel Stipend
+* Explore [funding through CALS](https://ip.cals.cornell.edu/professional-development/scholarships-awards-and-assistantships/g-burke-wright-scholarship-fund/) if you are a CALS student.
 * Register for [CEE 4560](https://classes.cornell.edu/browse/roster/FA19/class/CEE/4560) (you can assume you are going and if it turns out that you need to drop the course for whatever reason that is easily done even late in the semester). Regular add for this 2nd half of the semester course begins October 23rd and ends October 30th.
 * Register for [SPAN 1501: Strategies for Spanish Abroad](https://classes.cornell.edu/browse/roster/FA19/class/SPAN/1501) for the second half of the fall semester. This course will help you converse with the amazing people we will be meeting in Honduras. 
 * Funding decision by late October, early November
